@@ -1,2 +1,2 @@
-This wiki is a place to share terrain files.
+Anyone is free to share terrain files here.
 
